@@ -1,6 +1,6 @@
 
 pipeline {
-    agent { label 'MLAgent' }
+    agent { label 'windows-agent' }
 
     environment {
         IMAGE_NAME = 'wine-api'
